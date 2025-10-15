@@ -1,0 +1,25 @@
+# 🍀 Simple AI-like logic for waste sorting 🧠
+
+def sort_waste(item):
+    recyclable = ["paper", "cardboard", "plastic bottle", "can"]
+    organic = ["apple core", "banana peel", "food waste", "vegetable peel", "leftover food"]
+    hazardous = ["battery", "paint", "chemical"]
+    electronic = ["mobile phone", "laptop", "charger"]
+
+    item = item.lower()
+
+    if item in recyclable:
+        return "♻️ Recyclable Waste Bin"
+    elif item in organic:
+        return "🍎 Organic Waste Bin"
+    elif item in hazardous:
+        return "⚠️ Hazardous Waste Bin"
+    elif item in electronic:
+        return "💻 Electronic Waste Bin"
+    else:
+        return "🗑️ General Waste Bin"
+
+# 🧾 Example usage
+user_input = input("Enter the item you want to dispose (e.g., apple core, plastic bottle): ")
+bin_type = sort_waste(user_input)
+print(f"Place the '{user_input}' in the {bin_type}.")
